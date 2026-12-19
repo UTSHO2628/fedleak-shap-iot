@@ -1,0 +1,5 @@
+# Versions with which analysis/run_all.py rebuilt every table in results/ on 19 Dec 2026 (Python 3.13.18)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
